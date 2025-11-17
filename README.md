@@ -1,6 +1,6 @@
 # Hi, I'm Drew 👋
 
-🎓 **CS @ Georgia Tech** · M.S. Quantitative & Computational Finance (incoming)  
+🎓 **CS @ Georgia Tech**
 📊 Aspiring **Quant Researcher / Trader / Developer**  
 💻 Experience: **Morgan Stanley (2x SWE Intern)** · **Equifax (ML Engineer Intern)** · **Georgia Tech Student Foundation (Senior Quant Director)**  
 
