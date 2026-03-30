@@ -30,7 +30,7 @@
   Extracted risk-neutral densities from BTC/ETH options (Deribit API), fit arbitrage-free SVI smiles, applied Breeden–Litzenberger and COS methods, and built Plotly dashboards for vol surfaces, densities, and higher moments.
 
 - 🤖 **[Financial Markets RL Simulator](https://github.com/drewverzino/market-rl-simulator)**  
-  Multi-agent RL limit order book simulator (SPY, BTC, 10Y) with realistic frictions. PPO/SAC agents achieved ~39% CAGR and Sharpe ~1.3 over a 10-year backtest, with rich diagnostics (drawdown, PnL decomposition, entropy-regularized rewards).
+  Multi-agent RL limit order book simulator (SPY, BTC, 10Y) with realistic frictions. PPO/SAC agents achieved ~9% CAGR and Sharpe ~1.3 over a 10-year backtest, with rich diagnostics (drawdown, PnL decomposition, entropy-regularized rewards).
 
 - 📐 **[Neural PDE Models for Option Greeks](https://github.com/drewverzino/Neural-PDE-Option-Greeks)**  
   Physics-informed neural network embedding the Black–Scholes PDE to generate option Greeks across strikes, maturities, and volatilities, delivering faster and smoother sensitivities than finite-difference and vanilla Monte Carlo.
