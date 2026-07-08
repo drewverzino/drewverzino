@@ -1,46 +1,57 @@
 # Hi, I'm Drew 👋
 
-🎓 **CS @ Georgia Tech (Dec 2025)** · 🎓 **Incoming Baruch MFE (Fall 2026)**  
-📊 Aspiring **Quant Researcher / Trader / Developer**  
-💼 Experience: **Morgan Stanley (SWE Intern → Incoming Equity Derivatives Strats Intern)** · **Equifax (ML Engineer Intern)** · **Georgia Tech Student Foundation (Senior Quant Director)**  
+🎓 **Incoming Baruch MFE (Fall 2026)** · B.S. Computer Science, **Georgia Tech** (Dec 2025)  
+🎯 Aspiring **buy-side quant** — systematic research · derivatives & volatility · ML for markets
 
 ---
 
-## 🚀 What I Do
+## 🔎 Focus
 
-- ⚡ Build **execution algorithms, trading signals, and backtesting frameworks**
-- 📈 Research **time-series models, volatility surfaces, and deep learning in markets**
-- 🏦 Manage and mentor a 37-analyst team running a **$50K systematic quant portfolio** inside a **$2.6M endowment**
-- 🧮 Work at the intersection of **derivatives, stochastic modeling, and ML** with a focus on **alpha generation & risk**
+Incoming MFE student building **research-grade signals, derivatives tooling, and rigorous backtests**:
+
+- **Signal / alpha research** — factor construction, time-series & regime models, cross-sectional and time-series momentum
+- **Derivatives & volatility** — pricing and Greeks (Black–Scholes PDE, Monte Carlo, finite difference), arbitrage-free vol surfaces (SVI), risk-neutral densities
+- **Systematic portfolio construction** — mean-variance / HRP allocation, VaR & risk decomposition, cost-aware execution
+- **Robust evaluation** — walk-forward validation, bootstrap significance testing, overfitting controls
+
+Targeting **buy-side quantitative research / trading** for 2027.
 
 ---
 
-## 🛠 Tech + Quant Stack
+## 💼 Experience
 
-- **Languages:** Python · C++ · SQL · Java · TypeScript  
-- **Libraries/Tools:** NumPy · Pandas · scikit-learn · statsmodels · PyTorch · TensorFlow · Backtrader · Plotly/Dash · Streamlit  
-- **Quant:** Factor modeling · Time-series (ARIMA/GARCH, SARIMA) · Monte Carlo simulation · Vol surfaces & SVI · Risk-neutral densities · Portfolio optimization · IBKR API  
-- **Infra:** Kafka · Docker · Git · Linux · Azure DevOps  
+- **Morgan Stanley** — Equity Derivatives Strats *(current)* · Wealth Management Tech *(Summer 2025)*
+- **Hive Financial Systems** — Data Science: systematic credit allocation, backtesting, Monte Carlo validation
+- **Georgia Tech Student Foundation** — Senior Quant Director: led 37 analysts running a **$50K systematic sleeve** inside a **$2.6M** student-managed fund (~0.9 Sharpe)
 
 ---
 
 ## 🔬 Selected Projects
 
-- 📊 **[Option-Density-Viz](https://github.com/drewverzino/option-density-viz)**  
-  Extracted risk-neutral densities from BTC/ETH options (Deribit API), fit arbitrage-free SVI smiles, applied Breeden–Litzenberger and COS methods, and built Plotly dashboards for vol surfaces, densities, and higher moments.
+- 📊 **[option-density-viz](https://github.com/drewverzino/option-density-viz)** — *volatility surfaces & risk-neutral densities*  
+  Recovers arbitrage-free implied densities from equity and crypto options (Deribit): fits SVI smiles, applies Breeden–Litzenberger and COS methods, and renders interactive Plotly dashboards for surfaces, densities, and higher moments.
 
-- 🤖 **[Financial Markets RL Simulator](https://github.com/drewverzino/market-rl-simulator)**  
-  Multi-agent RL limit order book simulator (SPY, BTC, 10Y) with realistic frictions. PPO/SAC agents achieved ~9% CAGR and Sharpe ~1.3 over a 10-year backtest, with rich diagnostics (drawdown, PnL decomposition, entropy-regularized rewards).
+- 🤖 **[market-rl-simulator](https://github.com/drewverzino/market-rl-simulator)** — *execution & market microstructure*  
+  Multi-agent RL limit-order-book simulator (SPY, BTC, 10Y) with realistic frictions; PPO/SAC agents evaluated over a 10-year backtest (~1.3 Sharpe) with drawdown, PnL-decomposition, and entropy-regularized reward diagnostics.
 
-- 📐 **[Neural PDE Models for Option Greeks](https://github.com/drewverzino/Neural-PDE-Option-Greeks)**  
-  Physics-informed neural network embedding the Black–Scholes PDE to generate option Greeks across strikes, maturities, and volatilities, delivering faster and smoother sensitivities than finite-difference and vanilla Monte Carlo.
+- 📐 **[Neural-PDE-Option-Greeks](https://github.com/drewverzino/Neural-PDE-Option-Greeks)** — *derivatives pricing via PINNs*  
+  Physics-informed neural network embedding the Black–Scholes PDE to produce option Greeks across strikes, maturities, and vols — smoother and faster than finite-difference or vanilla Monte Carlo. *(Georgia Tech CS 7643, Deep Learning.)*
 
-- 🏦 **[Company Bankruptcy Predictor](https://github.com/jwstanly/company-bankruptcy-predictor)**  
-  End-to-end ML pipeline to forecast corporate bankruptcy from financial ratios. Trained Logistic Regression, Random Forest, SVM, Gradient Boosting, and Neural Nets; best SVM (RBF) model reached ~96–97% accuracy with strong recall on distressed firms.
+- 🏦 **[company-bankruptcy-predictor](https://github.com/jwstanly/company-bankruptcy-predictor)** — *applied ML*  
+  End-to-end pipeline forecasting corporate default from financial ratios (Logistic Regression → Random Forest → SVM → Gradient Boosting → neural nets), tuned for recall on distressed firms.
+
+---
+
+## 🛠 Toolkit
+
+- **Languages** — Python · C++ · SQL · Java
+- **Research / ML** — NumPy · pandas · SciPy · scikit-learn · statsmodels · XGBoost · PyTorch · TensorFlow
+- **Quant methods** — Factor models · Time-series (ARIMA/GARCH) · Regime detection (HMM) · Monte Carlo · Vol surfaces (SVI) · Risk-neutral densities · Portfolio optimization (Mean-Variance, HRP) · VaR & risk decomposition · Backtesting (walk-forward, bootstrap)
+- **Execution / tooling** — IBKR API · Backtrader · Plotly/Dash · Git · Linux · Docker
 
 ---
 
 ## 🤝 Connect
 
-- 📫 Email: [drew.verzino@gmail.com](mailto:drew.verzino@gmail.com)  
-- 💼 LinkedIn: [linkedin.com/in/drew-verzino](https://linkedin.com/in/drew-verzino)
+- 📫 [drew.verzino@gmail.com](mailto:drew.verzino@gmail.com)
+- 💼 [linkedin.com/in/drew-verzino](https://linkedin.com/in/drew-verzino)
