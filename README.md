@@ -28,6 +28,9 @@ Targeting **buy-side quantitative research / trading** for 2027.
 
 ## 🔬 Selected Projects
 
+- **[PRISM](https://github.com/drewverzino/PRISM)** — *dollar-neutral crypto statistical arbitrage*  
+  Built a regime-conditioned long/short portfolio using momentum, reversal, and funding carry. In a 332-week backtest, net Sharpe at $1M of simulated capital fell from 0.80 to 0.70 when impact was priced against eight hours of trading volume. [One-page research note](https://github.com/drewverzino/PRISM/blob/master/docs/presentation/PRISM_Research_Note.pdf)
+
 - 📊 **[option-density-viz](https://github.com/drewverzino/option-density-viz)** — *volatility surfaces & risk-neutral densities*  
   Fits SVI smiles to option quotes and estimates risk-neutral densities from call-price curvature using Breeden–Litzenberger. The [saved SPY example](https://github.com/drewverzino/option-density-viz/blob/main/docs/run_spy/results.json) reports 122 IV points and a negative density estimate at 35.9% of grid points before clipping.
 
