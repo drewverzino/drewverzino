@@ -1,16 +1,16 @@
 # Hi, I'm Drew 👋
 
-🎓 **Incoming Baruch MFE (Fall 2026)** · B.S. Computer Science, **Georgia Tech** (Dec 2025)  
+🎓 **Baruch MFE candidate (expected Dec 2027)** · B.S. Computer Science, **Georgia Tech** (Dec 2025)  
 🎯 Aspiring **buy-side quant** — systematic research · derivatives & volatility · ML for markets
 
 ---
 
 ## 🔎 Focus
 
-Incoming MFE student building **research-grade signals, derivatives tooling, and rigorous backtests**:
+My research interests include systematic trading, derivatives pricing, and strategy evaluation.
 
 - **Signal / alpha research** — factor construction, time-series & regime models, cross-sectional and time-series momentum
-- **Derivatives & volatility** — pricing and Greeks (Black–Scholes PDE, Monte Carlo, finite difference), arbitrage-free vol surfaces (SVI), risk-neutral densities
+- **Derivatives & volatility** — pricing and Greeks (Black–Scholes PDE, Monte Carlo, finite difference), volatility smile calibration (SVI) and static-arbitrage diagnostics, risk-neutral densities
 - **Systematic portfolio construction** — mean-variance / HRP allocation, VaR & risk decomposition, cost-aware execution
 - **Robust evaluation** — walk-forward validation, bootstrap significance testing, overfitting controls
 
@@ -20,22 +20,22 @@ Targeting **buy-side quantitative research / trading** for 2027.
 
 ## 💼 Experience
 
-- **Morgan Stanley** — Equity Derivatives Strats *(current)* · Wealth Management Tech *(Summer 2025)*
+- **Morgan Stanley** — Equity Derivatives Strats Summer Associate *(Summer 2026)* · Wealth Management Tech *(Summer 2025)*
 - **Hive Financial Systems** — Data Science: systematic credit allocation, backtesting, Monte Carlo validation
-- **Georgia Tech Student Foundation** — Senior Quant Director: led 37 analysts running a **$50K systematic sleeve** inside a **$2.6M** student-managed fund (~0.9 Sharpe)
+- **Georgia Tech Student Foundation** — Senior Quant Director: led 37 analysts running a **$50K systematic sleeve** inside a **$2.6M** student-managed fund
 
 ---
 
 ## 🔬 Selected Projects
 
 - 📊 **[option-density-viz](https://github.com/drewverzino/option-density-viz)** — *volatility surfaces & risk-neutral densities*  
-  Recovers arbitrage-free implied densities from equity and crypto options (Deribit): fits SVI smiles, applies Breeden–Litzenberger and COS methods, and renders interactive Plotly dashboards for surfaces, densities, and higher moments.
+  Fits SVI smiles to option quotes and estimates risk-neutral densities from call-price curvature using Breeden–Litzenberger. The [saved SPY example](https://github.com/drewverzino/option-density-viz/blob/main/docs/run_spy/results.json) reports 122 IV points and a negative density estimate at 35.9% of grid points before clipping.
 
 - 🤖 **[market-rl-simulator](https://github.com/drewverzino/market-rl-simulator)** — *execution & market microstructure*  
-  Multi-agent RL limit-order-book simulator (SPY, BTC, 10Y) with realistic frictions; PPO/SAC agents evaluated over a 10-year backtest (~1.3 Sharpe) with drawdown, PnL-decomposition, and entropy-regularized reward diagnostics.
+  Compares PPO, SAC, market-making, and baseline policies in a simulated order book using SPY, BTC, and a 10-year Treasury yield series. The simulator treats the yield level as a price, which limits how its [agent comparisons](https://github.com/drewverzino/market-rl-simulator/tree/master/results/summary) translate to tradable portfolios.
 
 - 📐 **[Neural-PDE-Option-Greeks](https://github.com/drewverzino/Neural-PDE-Option-Greeks)** — *derivatives pricing via PINNs*  
-  Physics-informed neural network embedding the Black–Scholes PDE to produce option Greeks across strikes, maturities, and vols — smoother and faster than finite-difference or vanilla Monte Carlo. *(Georgia Tech CS 7643, Deep Learning.)*
+  Benchmarked a physics-informed neural network against analytical Black–Scholes values, finite differences, and Monte Carlo. One [held-out evaluation](https://github.com/drewverzino/Neural-PDE-Option-Greeks/blob/main/results/full_report_run/oos_metrics.json) recorded mean absolute errors of 0.00852 for delta and 0.000534 for gamma. *(Georgia Tech Deep Learning.)*
 
 - 🏦 **[company-bankruptcy-predictor](https://github.com/jwstanly/company-bankruptcy-predictor)** — *applied ML*  
   End-to-end pipeline forecasting corporate default from financial ratios (Logistic Regression → Random Forest → SVM → Gradient Boosting → neural nets), tuned for recall on distressed firms.
