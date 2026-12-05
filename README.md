@@ -5,6 +5,16 @@
 
 ---
 
+## Featured research
+
+[![PRISM research overview and annual walk-forward Sharpe ratios](https://raw.githubusercontent.com/drewverzino/PRISM/master/docs/presentation/prism-overview.png)](https://github.com/drewverzino/PRISM)
+
+I built **PRISM**, a dollar-neutral crypto strategy, to test whether momentum, reversal, and funding forecasts could rank assets well enough to cover trading costs. Across 2,395 daily rankings, the top quintile outperformed the bottom by an average of **1.30 percentage points** over the next seven days. In a separate 332-week portfolio backtest, net Sharpe at $1M of simulated capital fell from **0.80 to 0.70** when market impact was estimated using eight hours of trading volume.
+
+**[Explore the code and results](https://github.com/drewverzino/PRISM)** · [Read the one-page note](https://github.com/drewverzino/PRISM/blob/master/docs/presentation/PRISM_Research_Note.pdf)
+
+---
+
 ## 🔎 Focus
 
 My research interests include systematic trading, derivatives pricing, and strategy evaluation.
@@ -27,9 +37,6 @@ Targeting **buy-side quantitative research / trading** for 2027.
 ---
 
 ## 🔬 Selected Projects
-
-- **[PRISM](https://github.com/drewverzino/PRISM)** — *dollar-neutral crypto statistical arbitrage*  
-  Built a regime-conditioned long/short portfolio using momentum, reversal, and funding carry. In a 332-week backtest, net Sharpe at $1M of simulated capital fell from 0.80 to 0.70 when impact was priced against eight hours of trading volume. [One-page research note](https://github.com/drewverzino/PRISM/blob/master/docs/presentation/PRISM_Research_Note.pdf)
 
 - 📊 **[option-density-viz](https://github.com/drewverzino/option-density-viz)** — *volatility surfaces & risk-neutral densities*  
   Fits SVI smiles to option quotes and estimates risk-neutral densities from call-price curvature using Breeden–Litzenberger. The [saved SPY example](https://github.com/drewverzino/option-density-viz/blob/main/docs/run_spy/results.json) reports 122 IV points and a negative density estimate at 35.9% of grid points before clipping.
